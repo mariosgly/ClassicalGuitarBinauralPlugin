@@ -1,0 +1,21 @@
+/Builds/**/build/
+/Builds/**/build-*/
+/Builds/**/Debug/
+/Builds/**/Release/
+/Builds/**/Intermediate Build Files/
+/Builds/**/DerivedData/
+
+*.xcuserstate
+*.xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+
+.DS_Store
+
+*.vst3
+*.component
+*.a
+*.app
+
+/dist/
+/*.zip
